@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de administración</title>
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/miEstilo.css">
+</head>
+<body>
+
+
+
+ 
+<main class="admin-contenedor">
+
+    <section class="admin-bienvenida">
+        <div>
+            <span class="admin-etiqueta">PANEL DE CONTROL</span>
+            <h1>¡Bienvenido, administrador!</h1>
+            <p>Gestiona y supervisa la plataforma FitStart.</p>
+        </div>
+
+        <div class="admin-icono">
+            <i class="bi bi-speedometer2"></i>
+        </div>
+    </section>
+
+    <section class="admin-tarjetas">
+
+        <article class="admin-tarjeta">
+            <div class="admin-tarjeta-icono">
+                <i class="bi bi-people-fill"></i>
+            </div>
+
+            <h2>Usuarios</h2>
+
+            <p>Consulta las cuentas registradas en FitStart.</p>
+
+            <button type="button" id="consultarUsuarios">
+                Consultar usuarios
+            </button>
+
+            <div id="listaUsuarios"></div>
+        </article>
+
+        <article class="admin-tarjeta">
+            <div class="admin-tarjeta-icono">
+                <i class="bi bi-activity"></i>
+            </div>
+
+            <h2>Ejercicios</h2>
+
+            <p>Consulta el catálogo de ejercicios disponibles.</p>
+
+            <a href="ejercicios.html" class="admin-enlace">
+                Ver ejercicios
+            </a>
+        </article>
+
+        <article class="admin-tarjeta">
+            <div class="admin-tarjeta-icono">
+                <i class="bi bi-gear-fill"></i>
+            </div>
+
+            <h2>Plataforma</h2>
+
+            <p>Panel de administración general de FitStart.</p>
+
+            <span class="admin-estado">
+                Sistema activo
+            </span>
+        </article>
+
+    </section>
+
+    <section class="admin-sesion">
+
+        <div>
+            <h3>Administración de cuenta</h3>
+            <p>Finaliza tu sesión de administrador de forma segura.</p>
+        </div>
+
+        <button type="button" id="cerrarSesion">
+            <i class="bi bi-box-arrow-right"></i>
+            Cerrar sesión
+        </button>
+
+    </section>
+
+</main>
+
+    <script src="js/usuarios.js"></script>
+
+</body>
+</html>
